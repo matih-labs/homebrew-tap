@@ -9,8 +9,8 @@
 # docs.brew.sh/Cask-Cookbook), so the engine reads the process table and, under
 # those, removes nothing (2.0.81, claude-rotation homebrew_replacing_kairos).
 cask "kairos" do
-  version "2.0.93"
-  sha256 "5d4843d34e6dc976d026e9df56649a9add4c611e3fefac8032115512cbb5d184"
+  version "2.0.94"
+  sha256 "9c29371bbb89eaa112b75e1feafe707563c940cd6d5bcc110dc05d2aa99d861b"
 
   url "https://github.com/matih-labs/kairos/releases/download/v#{version}/Kairos-#{version}-macOS.dmg"
   name "Kairos"
