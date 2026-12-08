@@ -1,5 +1,5 @@
 # Kairos for Mac, for Homebrew (2.0.47): `brew install --cask matih-labs/tap/kairos`.
-# The Release workflow writes it into matih-labs/homebrew-tap as Casks/kairos.rb
+# A release's homebrew step writes it into matih-labs/homebrew-tap as Casks/kairos.rb
 # (public/build-cask.sh fills in the version and the disk image's SHA-256).
 # Kairos updates itself, so Homebrew leaves updates to it (auto_updates).
 # Uninstalling runs what Kairos's Settings > Remove Kairos… runs: its
@@ -9,8 +9,8 @@
 # docs.brew.sh/Cask-Cookbook), so the engine reads the process table and, under
 # those, removes nothing (2.0.81, claude-rotation homebrew_replacing_kairos).
 cask "kairos" do
-  version "2.0.95"
-  sha256 "ec6b37d8d29a3606c69a745e8199367ee170be1223aa168f0e822c09248fdd07"
+  version "2.0.96"
+  sha256 "0924360f923b2f8105ceed083eb7abd94bf98bda3e7c453aa3795d5cb33da37f"
 
   url "https://github.com/matih-labs/kairos/releases/download/v#{version}/Kairos-#{version}-macOS.dmg"
   name "Kairos"
